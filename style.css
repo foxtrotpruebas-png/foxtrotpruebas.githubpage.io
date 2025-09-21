@@ -1,0 +1,140 @@
+
+/* Paleta de colores centralizada */
+:root {
+	--color-bg: #f4f4f4;
+	--color-matrix-bg: #fff;
+	--color-matrix-border: #2d89ef;
+	--color-label: #222;
+	--color-input-bg: #79ceff09;
+	--color-input-text: #000000;
+  --color-history-bg: #0459f811;
+  --color-history-border: #b0b0b0;
+  --color-history-cell: #333;
+  --color-history-title: #2d89ef;
+	--history-scale: 1.8; /* Ajusta este valor para cambiar la escala del historial */
+}
+.matrix-history {
+		margin-top: 1.2rem;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.5rem;
+		min-width: 120px;
+		position: relative;
+		transform: scale(var(--history-scale));
+		transform-origin: top center;
+}
+
+.history-matrix {
+	background: var(--color-history-bg);
+	border: 1.5px solid var(--color-history-border);
+	border-radius: 7px;
+	padding: 0.5rem 1rem;
+	font-size: 1rem;
+	min-width: 80px;
+	min-height: 32px;
+	box-shadow: 0 2px 6px #0001;
+	margin-bottom: 0.1rem;
+	transition: opacity 0.3s;
+}
+
+.history-matrix-grid {
+	display: grid;
+	grid-template-columns: repeat(2, 1.5rem); /* Ajusta según tamaño de matriz */
+	gap: 0.2rem;
+}
+
+.history-cell {
+	display: inline-block;
+	min-width: 1.5rem;
+	text-align: center;
+	color: var(--color-history-cell);
+	background: transparent;
+	font-size: 1rem;
+}
+
+body {
+	background: var(--color-bg);
+	margin: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+
+/* Contenedor de la barra de matrices */
+.matrix-bar-container {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	min-height: 100vh;
+	background: var(--color-bg);
+	padding-top: 3rem; /* Espacio desde arriba */
+}
+.history-matrix-op {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	justify-content: center;
+}
+
+/* Barra de matrices (el recuadro blanco) */
+.matrix-bar {
+	display: flex;
+	align-items: center;
+	gap: 1.2rem; /* Espacio entre matrices y operadores */
+	background: var(--color-matrix-bg);
+	border-radius: 12px;
+	box-shadow: 0 4px 16px #0002;
+	padding: 1.2rem 2rem;
+	border: 2px solid var(--color-matrix-border);
+}
+
+.matrix-bracket {
+	font-size: 2.2rem; /* Cambia para agrandar o achicar los corchetes */
+	font-family: 'Consolas', monospace;
+	color: var(--color-label);
+	margin: 0 0.2rem;
+	user-select: none;
+}
+
+.matrix-operator {
+	font-size: 1.5rem;
+	color: var(--color-label);
+	margin: 0 0.5rem;
+	user-select: none;
+}
+
+.matrix {
+	display: grid;
+	grid-template-columns: repeat(2, 3rem); /* Cambia el 2 por el número de columnas */
+	gap: 1rem;
+}
+
+.matrix input {
+	width: 3.2rem; /* Cambia para modificar el ancho de los inputs */
+	height: 3.2rem; /* Cambia para modificar el alto de los inputs */
+	text-align: center;
+	background: var(--color-input-bg);
+	color: var(--color-input-text);
+	border: 1px solid var(--color-matrix-border);
+	border-radius: 4px;
+	font-size: 1.5rem;
+}
+
+.apply-btn {
+	background: var(--color-matrix-border);
+	color: #fff;
+	border: none;
+	border-radius: 20px;
+	padding: 0.4rem 1.2rem;
+	font-size: 1rem;
+	font-weight: 500;
+	margin-left: 1rem;
+	cursor: pointer;
+	box-shadow: 0 2px 8px #0001;
+	transition: background 0.2s;
+}
+.apply-btn:hover {
+	background: #0078d4;
+}
+

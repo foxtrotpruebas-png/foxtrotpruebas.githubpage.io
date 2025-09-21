@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Matrices Editables</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+			<div class="matrix-bar-container">
+				<form id="matrix-form">
+					<div class="matrix-bar">
+						<span class="matrix-bracket">[</span>
+						<div class="matrix" id="matrixA"></div>
+						<span class="matrix-bracket">]</span>
+						<span class="matrix-operator">×</span>
+						<span class="matrix-bracket">[</span>
+						<div class="matrix" id="matrixB"></div>
+						<span class="matrix-bracket">]</span>
+						<span class="matrix-operator">=</span>
+						<span class="matrix-bracket">[</span>
+						<div class="matrix matrix-output" id="matrixC"></div>
+						<span class="matrix-bracket">]</span>
+						<button type="submit" class="apply-btn">Aplicar</button>
+					</div>
+				</form>
+				<div id="matrix-history" class="matrix-history"></div>
+			</div>
+		<script src="grid.js"></script>
+</body>
+</html>
+
